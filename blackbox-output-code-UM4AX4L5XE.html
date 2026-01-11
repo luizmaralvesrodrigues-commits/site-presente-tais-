@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Amor: Uma História em Capítulos</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f8f1f1;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #d4a574;
+            padding: 20px;
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #8b4513;
+        }
+        .chapter {
+            display: none;
+        }
+        .chapter.active {
+            display: block;
+        }
+        nav {
+            margin-top: 20px;
+        }
+        button {
+            background-color: #d4a574;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #b8860b;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 0.8em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Nosso Amor: Uma História em Capítulos</h1>
+        <p>Para a mulher da minha vida, que tornou tudo mágico.</p>
+    </header>
+
+    <div class="container">
+        <div id="intro" class="chapter active">
+            <h2>Introdução</h2>
+            <p>Esta é a nossa história, contada como um livro que começa com uma resenha animada e cresce em amor eterno. Cada capítulo é uma página da nossa jornada. Clique nos botões abaixo para navegar.</p>
+        </div>
+
+        <div id="chapter1" class="chapter">
+            <h2>Capítulo 1: O Convite para a Resenha</h2>
+            <p>Era uma noite comum quando recebi o convite para a resenha na casa do meu amigo. Eu fui sem grandes expectativas, só para relaxar e curtir com os colegas. Mas o destino tinha planos maiores. Lá, entre risadas e bebidas, eu te vi pela primeira vez – e algo dentro de mim mudou.</p>
+        </div>
+
+        <div id="chapter2" class="chapter">
+            <h2>Capítulo 2: Jogando Truco</h2>
+            <p>A resenha esquentou com uma partida de truco. Você se juntou ao grupo, e logo estávamos jogando juntos. Suas risadas ecoavam a cada mão vencida, e eu não conseguia tirar os olhos de você. Foi ali, entre cartas e brincadeiras, que senti uma conexão instantânea. Quem diria que um jogo simples seria o começo de tudo?</p>
+        </div>
+
+        <div id="chapter3" class="chapter">
+            <h2>Capítulo 3: Verdade ou Desafio</h2>
+            <p>Depois do truco, a noite virou verdade ou desafio. O clima estava leve, cheio de energia. Quando chegou a minha vez, o desafio foi ousado: dar um selinho em alguém. Meu coração acelerou, e eu escolhi você. Foi rápido, mas intenso – um toque que me deixou arrepiado e ansioso por mais.</p>
+        </div>
+
+        <div id="chapter4" class="chapter">
+            <h2>Capítulo 4: O Primeiro Beijo</h2>
+            <p>Aquele selinho foi o gatilho. Depois do desafio, comecei a conversar com você. Falamos sobre tudo – músicas, sonhos, risadas. O tempo passou voando, e logo estávamos sozinhos, trocando olhares que diziam mais que palavras. Foi ali que o primeiro beijo verdadeiro aconteceu, selando o início de algo especial.</p>
+        </div>
+
+        <div id="chapter5" class="chapter">
+            <h2>Capítulo 5: Conversas e Apaixonamento</h2>
+            <p>Depois daquela noite, não conseguimos parar de conversar. Mensagens diárias, encontros improvisados, e descobertas mútuas. Você me mostrou um lado meu que eu não conhecia, e eu me apaixonei por cada detalhe seu. De brincadeiras inocentes a momentos profundos, nosso amor cresceu rápido e forte.</p>
+        </div>
+
+        <div id="chapter6" class="chapter">
+            <h2>Capítulo 6: O Amor que Nasceu</h2>
+            <p>E assim, nossa história continua. De uma resenha casual a um amor que preenche minha vida. Você é minha namorada, minha parceira, minha alegria. Obrigado por aquele selinho desafiador e por tudo que veio depois. Eu te amo mais a cada dia. Vamos escrever o resto juntos.</p>
+        </div>
+
+        <nav>
+            <button onclick="showChapter('intro')">Introdução</button>
+            <button onclick="showChapter('chapter1')">Capítulo 1</button>
+            <button onclick="showChapter('chapter2')">Capítulo 2</button>
+            <button onclick="showChapter('chapter3')">Capítulo 3</button>
+            <button onclick="showChapter('chapter4')">Capítulo 4</button>
+            <button onclick="showChapter('chapter5')">Capítulo 5</button>
+            <button onclick="showChapter('chapter6')">Capítulo 6</button>
+        </nav>
+    </div>
+
+    <footer>
+        <p>Feito com amor para você. ❤️</p>
+    </footer>
+
+    <script>
+        function showChapter(chapterId) {
+            const chapters = document.querySelectorAll('.chapter');
+            chapters.forEach(chapter => chapter.classList.remove('active'));
+            document.getElementById(chapterId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
